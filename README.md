@@ -1,250 +1,366 @@
 <div align="center">
 
-# ESSUTHI MBANGUE ANGE ARMEL
+# 👋 Hi, I'm Essuthi Mbangue Ange Armel
 
-### Master's Degree Holder in Data Science • AI Enthusiast • Full-Stack Developer
+### AI Engineer • Data Scientist • Full-Stack Developer
+
 <p align="center">
-  Passionate about Artificial Intelligence, Data Science, and Software Engineering applied to real-world solutions.
+Building intelligent software that combines Artificial Intelligence, Data Science and Modern Software Engineering to solve real-world problems.
 </p>
 
 <p align="center">
-  <a href="https://github.com/EssuthiAnge">
-    <img src="https://img.shields.io/github/followers/EssuthiAnge?label=Followers&style=for-the-badge" />
-  </a>
-  <a href="https://github.com/EssuthiAnge">
-    <img src="https://img.shields.io/github/stars/EssuthiAnge?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=EssuthiAnge&style=for-the-badge" />
+
+<a href="https://github.com/EssuthiAnge">
+<img src="https://img.shields.io/github/followers/EssuthiAnge?style=for-the-badge&logo=github&label=Followers"/>
+
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=EssuthiAnge&style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Location-Cameroon-red?style=for-the-badge"/>
+
 </p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=EssuthiAnge&show_icons=true&theme=radical" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api?username=EssuthiAnge&show_icons=true&count_private=true&theme=github_dark&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=EssuthiAnge&theme=radical" />
+<img width="55%" src="https://github-readme-streak-stats.herokuapp.com?user=EssuthiAnge&theme=github-dark&hide_border=true"/>
 
 </div>
 
 ---
 
-# About Me
+# 💡 About Me
 
-- Graduated with a Master's degree in **Data Science**
-- Passionate about **Artificial Intelligence**, **Machine Learning**, and **Software Development**
-- Interested in building impactful solutions for:
-  - Healthcare
-  - Education
-  - Agriculture
-  - Finance
-  - Digital transformation in Africa
+I'm passionate about designing intelligent software that combines Artificial Intelligence, Data Science and Software Engineering to solve real-world challenges.
+
+My interests extend from machine learning and intelligent systems to scalable backend architectures and modern cross-platform applications.
+
+I enjoy building products that have a tangible impact in sectors such as healthcare, education, digital transformation and social innovation.
 
 ---
 
-# Tech Stack
+# 🚀 Currently Working On
+
+## 🛡️ SentinAI Pro *(Private Organization Project)*
+
+An enterprise AI platform designed to support trust-building, conflict prevention and intelligent decision-making.
+
+### Main Features
+
+- 🤖 AI-assisted decision support
+- 🧠 Intelligent case analysis
+- 🌍 Bilingual platform (French / English)
+- 📱 Flutter cross-platform application
+- ⚡ FastAPI backend
+- 🔒 Privacy & Security by Design
+- 📊 Smart dashboards and reporting
+- 📄 AI-powered report generation
+
+> **Repository Status**
+>
+> This project is currently under active development inside a private organization repository.
+> The source code is not publicly available.
+
+---
+
+# 🎯 Current Focus
+
+- Artificial Intelligence
+- Large Language Models (LLMs)
+- Machine Learning
+- Software Architecture
+- Flutter Development
+- FastAPI Backend Development
+- REST API Design
+- Cloud Deployment
+- MLOps
+- AI Engineering
+
+---
+
+# 🛠 Tech Stack
 
 ## Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,dart,cpp,c,java,js,ts,r"/>
+
+</p>
 
 ---
 
-## AI • Data Science • Machine Learning
+## Artificial Intelligence & Data Science
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+<p>
 
----
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
 
-## Web & Full-Stack Development
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-0C344B?style=for-the-badge&logo=prisma&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+- Scikit-Learn
+- Pandas
+- NumPy
+- OpenCV
 
 ---
 
-## Tools & Practices
+## Mobile & Frontend
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-![Netlify](https://img.shields.io/badge/Netlify-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
+<p>
+
+<img src="https://skillicons.dev/icons?i=flutter,html,css"/>
+
+</p>
 
 ---
 
-# Areas of Interest
+## Backend
 
-- Machine Learning & Deep Learning
-- Natural Language Processing (NLP)
-- Automatic Speech Recognition (ASR)
+<p>
+
+<img src="https://skillicons.dev/icons?i=fastapi"/>
+
+</p>
+
+- REST APIs
+- Authentication
+- Clean Architecture
+- Dependency Injection
+
+---
+
+## Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite"/>
+
+</p>
+
+---
+
+## DevOps & Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,vscode,azure"/>
+
+</p>
+
+---
+
+# 🌍 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
 - Computer Vision
-- Full-Stack Development
-- Backend APIs & System Design
-- Data Engineering & Optimization
+- Automatic Speech Recognition
+- Backend Engineering
+- Distributed Systems
+- Data Engineering
+- Software Architecture
+- Cloud Computing
 
 ---
 
-# Featured Projects
+# 📚 Research Interests
 
-## Speech Recognition in Yemba
+- Large Language Models
+- AI for Healthcare
+- AI for Conflict Prevention
+- Explainable AI
+- Trustworthy AI
+- Deep Learning
+- Computer Vision
+- Speech Technologies
+- Intelligent Decision Support Systems
 
-**Automatic Speech Recognition (ASR)** using Seq2Seq RNN architecture with attention mechanisms.
+---
 
-### Contributions
-- Data analysis
-- Deep learning model development
-- Testing & debugging
-- Code quality control
 
-🔗 Repository:  
+# 🚀 Featured Projects
+
+## 🛡️ SentinAI Pro *(Private Organization Project)*
+
+**Enterprise AI platform for trust-building, conflict prevention, and intelligent decision support.**
+
+**Technologies**
+
+`Flutter` • `Dart` • `FastAPI` • `Python` • `PostgreSQL` • `Docker` • `REST API`
+
+### Highlights
+
+- 🤖 AI-assisted decision support
+- 🧠 Intelligent analysis engine
+- 🌍 French & English interface
+- 📊 Smart dashboards
+- 📄 AI-powered report generation
+- 🔒 Privacy by Design
+- ⚙️ Modular architecture
+
+> 🚧 This project is currently under active development inside a private organization repository.
+
+---
+
+## 🎙️ Yemba Automatic Speech Recognition
+
+Deep Learning research project focused on Automatic Speech Recognition using Sequence-to-Sequence architectures with Attention mechanisms.
+
+**Key Contributions**
+
+- Speech data processing
+- Deep Learning model development
+- Model evaluation
+- Training optimization
+
+🔗 Repository
+
 https://github.com/EssuthiAnge/RNN-pour-ASR-en-Yemba
 
 ---
 
-## Marine Invertebrates Classification
+## 🐠 Marine Invertebrates Classification
 
-Web & mobile application for marine species classification using deep learning models.
+Deep Learning application for marine species classification.
 
-### Contributions
-- Data analysis
-- Project management
-- Testing & application improvement
+**Tech**
+
+Python • TensorFlow • CNN
+
+**Contributions**
+
+- Dataset preparation
+- Model development
+- Performance evaluation
 - Quality assurance
 
-🔗 Repository:  
+🔗 Repository
+
 https://github.com/EssuthiAnge/Classification-des-invertebres-marins
 
 ---
 
-## Essouma Jewelry — Luxury E-Commerce Platform *(In Progress)*
+## 💎 Essouma Jewelry *(Private Project)*
 
-Advanced full-stack e-commerce project focused on luxury UI/UX and dynamic backend architecture.
+Luxury e-commerce platform focused on modern UI/UX and scalable architecture.
 
-### Tech Stack
-- Next.js 15
-- React 19
-- TypeScript
-- Tailwind CSS
-- Prisma ORM
-- SQLite
-- Framer Motion
+**Tech Stack**
 
-### Key Features
-- Cinematic UI/UX
-- Responsive architecture
-- Product API system
-- Modern animations
-- Clean architecture approach
+Next.js • React • TypeScript • Tailwind CSS • Prisma • SQLite
 
-🔒 Private repository during development
+> 🚧 Currently under development.
 
 ---
 
-## Fondation Mpondo Kwedi Esther Website *(In Progress)*
+## 🌍 Fondation Mpondo Kwedi Esther
 
-Bilingual showcase website for a humanitarian foundation operating in rural communities.
+Responsive bilingual website developed for a humanitarian foundation.
 
-### Technologies
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
-- AOS
-- GLightbox
-- Netlify
+**Highlights**
 
-### Focus Areas
-- Multilingual SEO
-- Responsive design
-- Client-oriented development
-- Deployment workflow
+- Responsive Design
+- SEO Optimization
+- Accessibility
+- Deployment Workflow
 
-🚀 Public release planned after delivery
+> Public release planned after project delivery.
 
 ---
 
-# Academic & Research Work
-
-- Data Mining practical projects
-- Numerical & symbolic optimization using SymPy
-- Time Series Analysis with Dynamic Time Warping (DTW)
-- Logistic Regression & optimization experiments with Scikit-Learn
-
----
-
-# Currently Learning
-
-- Advanced Deep Learning
-- MLOps & AI Deployment
-- Software Architecture
-- Scalable Full-Stack Systems
-- AI Engineering Workflows
-
----
-
-# GitHub Analytics
+# 📈 GitHub Analytics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EssuthiAnge&layout=compact&theme=radical"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EssuthiAnge&layout=compact&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EssuthiAnge&theme=github_dark"/>
 
 </div>
 
 ---
 
-# Contact
+<div align="center">
 
-📧 Email  
-- essuthiange@gmail.com  
-- mbangueange@gmail.com
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=EssuthiAnge&theme=github-compact&hide_border=true"/>
 
-💼 LinkedIn  
-https://linkedin.com/in/essuthi
-
-💻 GitHub  
-https://github.com/EssuthiAnge
-
-📱 Phone  
-+237 656304897
-
-📍 Location  
-Yaoundé, Cameroon
-
----
-
-# Opportunities
-
-I am currently looking for opportunities in:
-
-- Artificial Intelligence
-- Machine Learning
-- Data Engineering
-- Software Development
-- Full-Stack Development
-
-Available for:
-- Remote opportunities
-- On-site opportunities in Yaoundé
+</div>
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my GitHub profile!
+[![trophy](https://github-profile-trophy.vercel.app/?username=EssuthiAnge&theme=algolia&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
-⭐ Feel free to explore my repositories and connect with me.
+</div>
+
+---
+
+# 💭 Engineering Philosophy
+
+> *"Great software is built by solving meaningful problems through simplicity, reliability, continuous learning, and collaboration."*
+
+I enjoy designing systems that are maintainable, scalable, and focused on delivering real value to users.
+
+---
+
+# 🌱 Currently Exploring
+
+- Large Language Models (LLMs)
+- AI Engineering
+- MLOps
+- Software Architecture
+- Cloud-native Applications
+- Distributed Systems
+- Intelligent Decision Support Systems
+
+---
+
+# 🤝 Let's Connect
+
+<p align="center">
+
+<a href="mailto:essuthiange@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/essuthi">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/EssuthiAnge">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💼 Open to Opportunities
+
+I'm always interested in collaborating on impactful projects involving:
+
+- 🤖 Artificial Intelligence
+- 📊 Data Science
+- ⚡ Backend Engineering
+- 📱 Flutter Development
+- 🧠 AI Research
+- 🌍 Open Source
+
+I enjoy working with multidisciplinary teams to design intelligent software that addresses real-world challenges.
+
+---
+
+<div align="center">
+
+## ⭐ Thanks for visiting my profile!
+
+*"Code with purpose. Learn continuously. Build for impact."*
+
+If you find my work interesting, feel free to explore my repositories, connect with me, or reach out for collaboration.
 
 </div>
