@@ -5,27 +5,22 @@
 ### AI Engineer • Data Scientist • Full-Stack Developer
 
 <p align="center">
-Building intelligent software that combines Artificial Intelligence, Data Science and Modern Software Engineering to solve real-world problems.
+  Building intelligent software that combines Artificial Intelligence, Data Science and Modern Software Engineering to solve real-world problems.
 </p>
 
 <p align="center">
-
-<a href="https://github.com/EssuthiAnge">
-<img src="https://img.shields.io/github/followers/EssuthiAnge?style=for-the-badge&logo=github&label=Followers"/>
-
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=EssuthiAnge&style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Open%20to-Collaboration-success?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Location-Cameroon-red?style=for-the-badge"/>
-
+  <a href="https://github.com/EssuthiAnge">
+    <img src="https://img.shields.io/github/followers/EssuthiAnge?style=for-the-badge&logo=github&label=Followers"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=EssuthiAnge&style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Location-Cameroon-red?style=for-the-badge"/>
 </p>
 
 <img width="55%" src="https://github-readme-stats.vercel.app/api?username=EssuthiAnge&show_icons=true&count_private=true&theme=github_dark&hide_border=true"/>
 
-<img width="55%" src="https://github-readme-streak-stats.herokuapp.com?user=EssuthiAnge&theme=github-dark&hide_border=true"/>
+<!-- CORRECTION ICI : J'ai ajouté le "/" avant le "?" -->
+<img width="55%" src="https://github-readme-streak-stats.herokuapp.com/?user=EssuthiAnge&theme=github-dark&hide_border=true"/>
 
 </div>
 
@@ -85,9 +80,7 @@ An enterprise AI platform designed to support trust-building, conflict preventio
 ## Programming Languages
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=python,dart,cpp,c,java,js,ts,r"/>
-
+  <img src="https://skillicons.dev/icons?i=python,dart,cpp,c,java,js,ts,r"/>
 </p>
 
 ---
@@ -95,9 +88,7 @@ An enterprise AI platform designed to support trust-building, conflict preventio
 ## Artificial Intelligence & Data Science
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
 </p>
 
 - Scikit-Learn
@@ -110,9 +101,7 @@ An enterprise AI platform designed to support trust-building, conflict preventio
 ## Mobile & Frontend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=flutter,html,css"/>
-
+  <img src="https://skillicons.dev/icons?i=flutter,html,css"/>
 </p>
 
 ---
@@ -120,9 +109,7 @@ An enterprise AI platform designed to support trust-building, conflict preventio
 ## Backend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=fastapi"/>
-
+  <img src="https://skillicons.dev/icons?i=fastapi"/>
 </p>
 
 - REST APIs
@@ -135,9 +122,7 @@ An enterprise AI platform designed to support trust-building, conflict preventio
 ## Database
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite"/>
-
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,sqlite"/>
 </p>
 
 ---
@@ -145,9 +130,7 @@ An enterprise AI platform designed to support trust-building, conflict preventio
 ## DevOps & Tools
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,vscode,azure"/>
-
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,vscode,azure"/>
 </p>
 
 ---
@@ -276,8 +259,10 @@ Responsive bilingual website developed for a humanitarian foundation.
 
 <div align="center">
 
+<!-- Top Langs -->
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EssuthiAnge&layout=compact&theme=github_dark&hide_border=true"/>
 
+<!-- Repos per language -->
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EssuthiAnge&theme=github_dark"/>
 
 </div>
@@ -286,6 +271,7 @@ Responsive bilingual website developed for a humanitarian foundation.
 
 <div align="center">
 
+<!-- Activity Graph -->
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=EssuthiAnge&theme=github-compact&hide_border=true"/>
 
 </div>
@@ -294,6 +280,7 @@ Responsive bilingual website developed for a humanitarian foundation.
 
 <div align="center">
 
+<!-- Trophies -->
 [![trophy](https://github-profile-trophy.vercel.app/?username=EssuthiAnge&theme=algolia&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
@@ -323,19 +310,15 @@ I enjoy designing systems that are maintainable, scalable, and focused on delive
 # 🤝 Let's Connect
 
 <p align="center">
-
-<a href="mailto:essuthiange@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/essuthi">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/EssuthiAnge">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="mailto:essuthiange@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/essuthi">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/EssuthiAnge">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
