@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Essuthi%20Mbangue%20Ange%20Armel&fontColor=ffffff&fontSize=38&fontAlignY=38&desc=Data%20Scientist%20%C2%B7%20AI%20Engineer%20%C2%B7%20Python%20%26%20Full-Stack&descAlignY=60&descSize=17" width="100%"/>
-
-<a href="https://github.com/EssuthiAnge"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=4FC3F7&center=true&vCenter=true&width=640&lines=LLMs+%26+agents+IA+en+production;Data+Engineering+%C2%B7+ETL+%C2%B7+Data+Mart+%C2%B7+BI;Deep+Learning+%C2%B7+Vision+%C2%B7+Speech;Python+propre%2C+test%C3%A9+et+d%C3%A9ployable" alt="Typing SVG" /></a>
+<img src="assets/banner.svg" alt="Essuthi Mbangué Ange Armel" width="100%"/>
 
 <br/>
 
@@ -27,15 +25,15 @@
 
 Ce qui me distingue :
 
-- **Un socle d'ingénieur** : architecture propre, tests (Pytest), typage (Mypy), CI/CD, Docker.
-- **Une vraie pratique de l'IA** : LLMs, deep learning, vision par ordinateur, traitement de la parole.
-- **Le réflexe production** : sécurité, confidentialité (*privacy-by-design*) et maintenabilité dès la conception.
+- 🧱 **Un socle d'ingénieur** : architecture propre, tests (Pytest), typage (Mypy), CI/CD, Docker.
+- 🧠 **Une vraie pratique de l'IA** : LLMs, deep learning, vision par ordinateur, traitement de la parole.
+- 🔐 **Le réflexe production** : sécurité, confidentialité (*privacy-by-design*) et maintenabilité dès la conception.
 
-> **Je recherche une alternance dès [MOIS ANNÉE]** en **Data Science, IA ou ingénierie Python** (rythme **3 semaines entreprise / 1 semaine école**). Je suis à Paris et ouvert à l'Île-de-France.
+> 📬 **Je recherche une alternance dès [MOIS ANNÉE]** en **Data Science, IA ou ingénierie Python** (rythme **3 semaines entreprise / 1 semaine école**). Je suis à Paris et ouvert à l'Île-de-France.
 
 ---
 
-## Stack technique
+## 🛠️ Stack technique
 
 <div align="center">
 
@@ -141,6 +139,5 @@ Plateforme web full-stack et pipeline BI automatisé pour un lycée technique ag
 [![LinkedIn](https://img.shields.io/badge/Me_contacter_sur_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/essuthi)
 [![Email](https://img.shields.io/badge/Écrire_par_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:essuthiange@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
 
 </div>
