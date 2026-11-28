@@ -2,11 +2,6 @@
 
 <img src="assets/banner.svg" alt="ESSUTHI MBANGUE Ange Armel" width="100%"/>
 
-<br/>
-
-[🇬🇧 **English**](README.md) · [🇫🇷 Français](README.fr.md)
-
-<br/>
 
 ![Status](https://img.shields.io/badge/🎯_Looking_for-Apprenticeship-2ea44f?style=for-the-badge)
 ![Schedule](https://img.shields.io/badge/Schedule-3_weeks_company_/_1_week_school-0A66C2?style=for-the-badge)
