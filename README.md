@@ -10,10 +10,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/essuthi)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:essuthiange@gmail.com)
-[![Portfolio](https://img.shields.io/badge/SentinAI-sentinai4peace.fr-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sentinai4peace.fr)
-<!-- Ajoute ton CV : [![CV](https://img.shields.io/badge/📄_CV-PDF-black?style=for-the-badge)](LIEN_VERS_TON_CV.pdf) -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-sentinai4peace.fr-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sentinai4peace.fr)
 
-*Je construis des systèmes intelligents qui font le pont entre la recherche en IA et l'ingénierie logicielle fiable.*
+*Je conçois des solutions intelligentes et des systèmes logiciels fiables, sécurisés et orientés production.*
 
 </div>
 
@@ -21,15 +20,18 @@
 
 ## 👋 À propos
 
-Étudiant en **Master Data & AI Project Management (ESIC Paris)**, titulaire d'un **Master 1 en Informatique (Data Science)** validé, je conçois et déploie des solutions d'IA **de bout en bout** : de la donnée brute jusqu'à l'API et l'interface utilisateur.
+Étudiant en **Mastère 1 Data & AI Project Management à l'ESIC Paris**, titulaire d'un **Master 1 en Informatique, spécialité Science des données**, je m'intéresse à la conception de systèmes intelligents, à l'ingénierie logicielle et à la sécurisation des infrastructures.
 
-Ce qui me distingue :
+Mon approche consiste à aller au-delà du développement d'un modèle ou d'une application : je cherche à comprendre, concevoir, développer, sécuriser et déployer des solutions complètes.
 
-- 🧱 **Un socle d'ingénieur** : architecture propre, tests (Pytest), typage (Mypy), CI/CD, Docker.
-- 🧠 **Une vraie pratique de l'IA** : LLMs, deep learning, vision par ordinateur, traitement de la parole.
-- 🔐 **Le réflexe production** : sécurité, confidentialité (*privacy-by-design*) et maintenabilité dès la conception.
+### Mes domaines d'intervention
 
-> 📬 **Je recherche une alternance dès [MOIS ANNÉE]** en **Data Science, IA ou ingénierie Python** (rythme **3 semaines entreprise / 1 semaine école**). Je suis à Paris et ouvert à l'Île-de-France.
+- 🧠 **Data & Intelligence artificielle** : Machine Learning, Deep Learning, Computer Vision, NLP et LLM.
+- ⚙️ **Software Engineering** : développement Python, API REST, architecture logicielle et applications Full Stack.
+- 🗄️ **Data Engineering & Databases** : modélisation, ETL, bases relationnelles et NoSQL.
+- 🔐 **DevSecOps & Infrastructure** : conteneurisation, sécurité applicative, gestion des accès, sauvegarde et restauration.
+
+> 📬 **Je recherche une alternance dès [MOIS ANNÉE]** en Data Science, Intelligence Artificielle, Backend Python ou DevSecOps, avec un rythme de **3 semaines en entreprise / 1 semaine à l'école**. Basé à Paris, je suis ouvert aux opportunités en Île-de-France.
 
 ---
 
@@ -37,17 +39,19 @@ Ce qui me distingue :
 
 <div align="center">
 
-| | Technologies |
+| Domaine | Technologies |
 | :--- | :--- |
-| 🐍 **Cœur** | `Python` · `SQL` |
-| 🤖 **IA & Data Science** | `PyTorch` · `TensorFlow` · `Scikit-Learn` · `Pandas` · `NumPy` · `OpenCV` · `LLMs (Claude, GPT-4.1)` |
-| ⚙️ **Backend & APIs** | `FastAPI` · `Django` · `Flask` · `Django REST Framework` · `Clean Architecture` |
-| 🗄️ **Data & BI** | `PostgreSQL` · `MySQL` · `SQLite` · `SQLAlchemy` · `Power BI` · `ETL` |
-| 🎨 **Front & Mobile** | `Flutter` · `Next.js` · `React` · `HTML5/CSS3` |
-| 🚀 **DevOps & Qualité** | `Docker` · `Git` · `GitHub Actions` · `Linux` · `Nginx` · `Azure` · `Pytest` · `Mypy` |
-| 💬 **Autres langages** | `TypeScript` · `JavaScript` · `Java` · `Dart` · `C++` · `C` · `R` |
+| 🐍 **Programmation** | `Python` · `SQL` · `JavaScript` · `TypeScript` · `Java` · `Dart` · `C` · `C++` · `R` |
+| 🧠 **IA & Data Science** | `PyTorch` · `TensorFlow` · `Scikit-Learn` · `Pandas` · `NumPy` · `OpenCV` · `LLMs` · `NLP` |
+| ⚙️ **Backend & Software Engineering** | `FastAPI` · `Django` · `Flask` · `Django REST Framework` · `SQLAlchemy` · `Clean Architecture` |
+| 🗄️ **Bases de données & Data Engineering** | `PostgreSQL` · `MySQL` · `MongoDB` · `SQLite` · `ETL` · `Power BI` |
+| 🎨 **Frontend & Mobile** | `Flutter` · `React` · `Next.js` · `HTML5` · `CSS3` |
+| 🔐 **DevSecOps & Sécurité** | `Docker` · `Docker Compose` · `Linux` · `Git` · `GitHub Actions` · `Nginx` · `TLS` · `GPG` |
+| 🧪 **Qualité & Outils** | `Pytest` · `Mypy` · `MongoDB Compass` · `mongosh` · `DBeaver` |
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,django,flask,postgres,docker,githubactions,linux,azure,flutter,nextjs,react,ts&perline=15" alt="Skills" />
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,django,flask,postgres,mysql,mongodb,docker,githubactions,linux,nginx,flutter,nextjs,react,ts&perline=9" alt="Technologies"/>
 
 </div>
 
@@ -56,65 +60,101 @@ Ce qui me distingue :
 ## 🚀 Projets phares
 
 ### 🛡️ SentinAI Pro — Plateforme IA d'entreprise
+
 **[sentinai4peace.fr](https://sentinai4peace.fr)** · Prévention des conflits, médiation et aide à la décision.
 
-- 📄 Workflows automatisés d'**analyse de documents et de dossiers** par LLM
-- 🌍 Interface **bilingue FR/EN**
-- 🔒 Backend **privacy-by-design**
-- **Stack :** `Python` `FastAPI` `Claude` `GPT-4.1` `Flutter` `PostgreSQL`
+- Workflows automatisés d'analyse de documents et de dossiers par LLM.
+- Interface bilingue français / anglais.
+- Développement d'API et intégration de services d'intelligence artificielle.
+- Backend conçu avec une attention particulière à la confidentialité et à la sécurité des données.
+- **Stack :** `Python` `FastAPI` `Claude` `Flutter` `PostgreSQL` `Docker`
 
 ---
 
 ### 🐚 Classification d'invertébrés marins — Vision par ordinateur
-Application web et mobile qui reconnaît **134 espèces** à partir d'une photo.
+
+Application web et mobile permettant de reconnaître **134 espèces** à partir d'une photographie.
 
 | 🎯 F1-score | 🔍 Précision | ⚡ Inférence | 🧬 Modèle |
 | :---: | :---: | :---: | :---: |
 | **88 %** | **89 %** | **< 5 s** | ViT-Base fine-tuné |
 
-- Intégration dans une **app Django** et un **client mobile hors-ligne**
-- **Stack :** `PyTorch (timm)` `Django` `Android` `Pandas`
+- Développement et entraînement d'un modèle de classification d'images.
+- Intégration dans une application Django et un client mobile.
+- **Stack :** `PyTorch` `timm` `Django` `Android` `Pandas`
 - 👉 [Voir le dépôt](https://github.com/EssuthiAnge/Classification-des-invertebres-marins)
 
 ---
 
 ### 🎙️ ASR Yemba — Reconnaissance vocale d'une langue peu dotée
-Recherche en deep learning pour la **transcription syllabique et tonale** du Yemba.
 
-- Prétraitement audio : **spectrogrammes de Mel (16 kHz)**
-- Modèle : **Seq2Seq Bi-GRU** avec **attention de Bahdanau**
-- Évaluation (WER) avec JiWER, démo via **Gradio**
+Recherche en Deep Learning pour la transcription syllabique et tonale du Yemba.
+
+- Prétraitement audio : spectrogrammes de Mel (16 kHz).
+- Modèle : Seq2Seq Bi-GRU avec attention de Bahdanau.
+- Évaluation des performances avec WER et JiWER.
+- Démonstration interactive avec Gradio.
 - **Stack :** `PyTorch` `Torchaudio` `Gradio` `JiWER`
 - 👉 [Voir le dépôt](https://github.com/EssuthiAnge/RNN-pour-ASR-en-Yemba)
 
 ---
 
-### 📊 LTPA Yabassi — Plateforme institutionnelle & Data Mart
-Plateforme web full-stack et pipeline BI automatisé pour un lycée technique agricole.
+### 🏦 Banque NEOLIS — Architecture de bases de données & sécurité
 
-- **ETL** automatisé : `Python` `Pandas` `SQLAlchemy`
-- **Data Mart PostgreSQL** en schéma en étoile
-- **Tableaux de bord Power BI** interactifs (KPI)
+Projet de conception et de sécurisation d'un système d'information bancaire.
+
+- Modélisation des données : MCD, MLD et schémas relationnels.
+- Administration de plusieurs environnements PostgreSQL.
+- Gestion des rôles, privilèges et séparation des environnements.
+- Manipulation de MongoDB : collections, documents, requêtes MQL et audit.
+- Conteneurisation des services avec Docker Compose.
+- **Stack :** `PostgreSQL` `MongoDB` `mongosh` `MongoDB Compass` `Docker` `DBeaver`
 
 ---
 
-## 🔬 Centres d'intérêt & veille
+### 🔐 SecureDataCorp — Sécurisation & restauration du SI
 
-| Thème | Ce que j'explore |
+Projet de sécurisation d'un système d'information confronté à un scénario de ransomware.
+
+- Sécurisation des communications MySQL avec TLS.
+- Automatisation des sauvegardes chiffrées avec GPG.
+- Stratégies de sauvegarde et de restauration des données.
+- Administration d'un environnement Linux.
+- **Stack :** `Linux` `MySQL` `TLS` `GPG` `Bash` `VirtualBox`
+
+---
+
+### 📊 LTPA Yabassi — Plateforme institutionnelle & Data Mart
+
+Plateforme web Full Stack et pipeline BI automatisé pour un lycée technique agricole.
+
+- ETL automatisé avec Python et Pandas.
+- Data Mart PostgreSQL organisé en schéma en étoile.
+- Tableaux de bord Power BI interactifs et indicateurs KPI.
+- **Stack :** `Python` `Pandas` `SQLAlchemy` `PostgreSQL` `Power BI`
+
+---
+
+## 🔬 Centres d'intérêt & veille technologique
+
+| Thème | Axes d'exploration |
 | :--- | :--- |
-| 🧭 **IA de confiance & explicable** | Modèles auditables, contraintes de confidentialité dès la conception |
-| 🤝 **LLMs appliqués & agents** | RAG et workflows LLM multi-étapes fiables en production |
-| ⚙️ **MLOps & APIs scalables** | Relier l'expérimentation data science à un backend propre et testé |
+| 🧠 **IA de confiance** | IA explicable, modèles auditables, confidentialité des données |
+| 🤖 **LLMs & Agents IA** | RAG, orchestration et workflows intelligents |
+| 🔐 **DevSecOps** | Sécurité intégrée au cycle de développement, gestion des secrets et analyse des vulnérabilités |
+| ⚙️ **Software Engineering** | Architecture logicielle, qualité du code, tests et maintenabilité |
+| 🗄️ **Data Engineering** | Pipelines de données, architectures relationnelles et NoSQL |
 
 ---
 
 ## 🧭 Ma façon de travailler
 
 ```text
-1. Comprendre le besoin métier avant de choisir le modèle
-2. Mesurer : une métrique claire avant d'optimiser
-3. Livrer simple, testé et documenté, puis itérer
-4. Protéger les données dès la première ligne de code
+1. Comprendre le besoin métier avant de choisir la technologie.
+2. Concevoir une architecture adaptée et évolutive.
+3. Développer avec une attention particulière à la qualité du code.
+4. Tester, sécuriser et documenter chaque composant.
+5. Déployer, observer et améliorer continuellement.
 ```
 
 ---
@@ -123,10 +163,11 @@ Plateforme web full-stack et pipeline BI automatisé pour un lycée technique ag
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=EssuthiAnge&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" height="170" alt="Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EssuthiAnge&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Langages" />
+<img src="https://github-readme-stats.vercel.app/api?username=EssuthiAnge&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" height="170" alt="Statistiques GitHub"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EssuthiAnge&theme=tokyo-night&hide_border=true" width="95%" alt="Activité" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EssuthiAnge&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Langages utilisés"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=EssuthiAnge&theme=tokyo-night&hide_border=true" width="95%" alt="Activité GitHub"/>
 
 </div>
 
@@ -134,10 +175,10 @@ Plateforme web full-stack et pipeline BI automatisé pour un lycée technique ag
 
 <div align="center">
 
-### 📩 Discutons de votre prochain projet Data & IA
+### 📩 Construisons ensemble des solutions Data, IA et logicielles fiables.
 
 [![LinkedIn](https://img.shields.io/badge/Me_contacter_sur_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/essuthi)
-[![Email](https://img.shields.io/badge/Écrire_par_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:essuthiange@gmail.com)
 
+[![Email](https://img.shields.io/badge/Écrire_par_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:essuthiange@gmail.com)
 
 </div>
